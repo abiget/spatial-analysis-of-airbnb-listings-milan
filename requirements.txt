@@ -10,3 +10,5 @@ scipy >= 1.17.0
 seaborn >= 0.13.2
 # easynmt >= 2.0.2
 scikit-learn >= 1.8.0
+folium >= 0.20.0
+mapclassify >= 2.10.0
