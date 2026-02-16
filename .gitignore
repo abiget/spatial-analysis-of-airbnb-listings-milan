@@ -4,3 +4,4 @@ __pycache__/
 data/
 papers/
 milan_listings.csv.gz
+.env
