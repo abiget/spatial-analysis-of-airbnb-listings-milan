@@ -12,3 +12,4 @@ seaborn >= 0.13.2
 scikit-learn >= 1.8.0
 folium >= 0.20.0
 mapclassify >= 2.10.0
+statsmodels >= 0.14.6
