@@ -5,3 +5,5 @@ data/
 papers/
 milan_listings.csv.gz
 .env
+cache/
+.vscode/

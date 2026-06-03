@@ -1,15 +1,18 @@
-numpy >= 2.4.2
-pandas >= 3.0.0
-torch >= 2.10.0
-transformers >= 5.1.0
-geopandas >= 1.1.2
-shapely >= 2.1.2
-matplotlib >= 3.10.8
-seaborn >= 0.12.2
-scipy >= 1.17.0
-seaborn >= 0.13.2
-# easynmt >= 2.0.2
-scikit-learn >= 1.8.0
-folium >= 0.20.0
-mapclassify >= 2.10.0
-statsmodels >= 0.14.6
+# numpy == 2.4.2 there was an issue with spreg, so we are using 1.26.x which is compatible with spreg 1.8.5
+numpy>=1.26,<2.0
+pandas == 3.0.0
+torch == 2.10.0
+transformers == 5.1.0
+geopandas == 1.1.2
+shapely == 2.1.2
+matplotlib == 3.10.8
+scipy == 1.17.0
+seaborn == 0.13.2
+scikit-learn == 1.8.0
+folium == 0.20.0
+mapclassify == 2.10.0
+statsmodels == 0.14.6
+libpysal == 4.14.1
+esda == 2.8.1
+spreg == 1.8.5
+word2number == 1.1
