@@ -85,6 +85,14 @@ The project is organized as follows:
 ├── requirements.txt       # Python package dependencies
 └── README.md              # This file
 ```
+## Interactive Maps
+
+Explore the spatial results:
+   * https://abiget.github.io/spatial-analysis-of-airbnb-listings-milan
+     
+- 📍 [Price Distribution Map](https://abiget.github.io/spatial-analysis-of-airbnb-listings-milan/maps/map_price_distribution.html)
+- 🌡️ [Socio-Environmental Factors Map](https://abiget.github.io/spatial-analysis-of-airbnb-listings-milan/maps/map_socio_environmental.html)
+- 🧠 [Peer Contagion (LISA Clusters)](https://abiget.github.io/spatial-analysis-of-airbnb-listings-milan/maps/map_peer_contagion_lisa.html)
 
 ## Conclusion
 
